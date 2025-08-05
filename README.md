@@ -1,4 +1,4 @@
-# Aspora: Machine Coding Round
+# Machine Coding Round
 
 ## Objective
 

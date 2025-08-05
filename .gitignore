@@ -15,6 +15,7 @@ mvnw
 *.iml
 *.ipr
 .gradle/
+demoproject.iml
 
 
 ## OSX ##

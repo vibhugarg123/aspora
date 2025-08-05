@@ -16,25 +16,25 @@ import lombok.experimental.Accessors;
 @ToString(callSuper = true)
 @Accessors(chain = true)
 public class Transaction extends BaseEntity {
-    // can be null for deposit
-    private String sourceAccountNumber;
+  // can be null for deposit
+  private String sourceAccountNumber;
 
-    // can be null for withdrawal
-    private String destinationAccountNumber;
+  // can be null for withdrawal
+  private String destinationAccountNumber;
 
-    private Double amount;
+  private Double amount;
 
-    @Enumerated(EnumType.STRING)
-    private TransactionType transactionType;
+  @Enumerated(EnumType.STRING)
+  private TransactionType transactionType;
 
-    @Enumerated(EnumType.STRING)
-    private TransactionStatus transactionStatus;
+  @Enumerated(EnumType.STRING)
+  private TransactionStatus transactionStatus;
 
-    private String failureReason;
+  private String failureReason;
 
-    @Enumerated(EnumType.STRING)
-    private ErrorCode errorCode;
+  @Enumerated(EnumType.STRING)
+  private ErrorCode errorCode;
 
-    @Column(name = "request_id")
-    private String requestId;
+  @Column(name = "request_id")
+  private String requestId;
 }
